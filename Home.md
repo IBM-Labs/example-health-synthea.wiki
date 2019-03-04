@@ -10,7 +10,7 @@ Transforming and loading big data CSV files into a DB2 for z/OS database
 
 ### Github repo
 
-* https://github.ibm.com/IBM/summit-health-synthea/
+* https://github.com/IBM/summit-health-synthea/
 
 # Summary
 
